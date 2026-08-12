@@ -6,6 +6,9 @@ def create_app():
     app.config.from_pyfile('config.py')
     init_mongo(app)
 
+    from routes.dev1_users.auth_routes import init_oauth
+    init_oauth(app)
+
     # Register blueprints
     from routes.dev1_users.auth_routes import auth_bp
     from routes.dev1_users.profile_routes import profile_bp

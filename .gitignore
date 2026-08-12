@@ -6,3 +6,9 @@ venv/
 .DS_Store
 node_modules/
 *.log
+
+venv/
+venv312/
+__pycache__/
+*.pyc
+.env
